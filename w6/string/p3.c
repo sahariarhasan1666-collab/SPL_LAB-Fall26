@@ -5,11 +5,15 @@ int main() {
     puts("enter name");
     gets(x);
 
-    int count = 1;
+    int count = 0;
     for (int i = 0; x[i] != '\0'; i++) {
-        if (x[i] == ' ')
-            count++;
+        count++;
     }
-    printf("%d", count);
+    for (int i = 0, j = count - 1; i < j; i++, j--) {
+        int temp = x[i];
+        x[i] = x[j];
+        x[j] = temp;
+    }
+    puts(x);
     return 0;
 }
