@@ -43,9 +43,7 @@ int main() {
     }
 
     if (ck == 1) {
-        for (int i = 0; i < x; i++) {
-            printf("%d", temp[i]);
-        }
+        puts(temp);
     } else
         printf("Empty Set");
 
