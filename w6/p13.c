@@ -36,7 +36,7 @@ int main() {
 
 
 
-//(koster imoji )
+
 
 
     return 0;
