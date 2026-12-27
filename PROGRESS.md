@@ -3,13 +3,13 @@
 
 | Week | Practice | Error Log | Reflection |
 |---|---|---|---|
-| Week 01 | [ ] | [ ] | [ ] |
-| Week 02 | [ ] | [ ] | [ ] |
-| Week 03 | [ ] | [ ] | [ ] |
-| Week 04 | [ ] | [ ] | [ ] |
-| Week 05 | [ ] | [ ] | [ ] |
-| Week 06 | [ ] | [ ] | [ ] |
-| Week 07 | [ ] | [ ] | [ ] |
+| Week 01 | [Manual  ] | [ ] | [ ] |
+| Week 02 | [   Manual  ] | [ ] | [ ] |
+| Week 03 | [ Manual] | [ ] | [ ] |
+| Week 04 | [ Manual] | [ ] | [ ] |
+| Week 05 | [uploaded ] | [ ] | [ ] |
+| Week 06 | [ uploaded] | [ ] | [ ] |
+| Week 07 | [ uploaded] | [ ] | [ ] |
 | Week 08 | [ ] | [ ] | [ ] |
 | Week 09 | [ ] | [ ] | [ ] |
 | Week 10 | [ ] | [ ] | [ ] |
