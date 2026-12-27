@@ -5,7 +5,7 @@
 int main() {
      char x[100];
      gets(x);
-     int len=strlen(x);
+     int len=0;
      //printf("%d",len);
      for (int i=0,j=len-1;i<j;i++,j--){
         int temp=x[i];
@@ -13,7 +13,7 @@ int main() {
         x[j]=temp;
 
      }
-     puts(x);
+    
 
     return 0;
 }
