@@ -8,7 +8,7 @@ int main() {
     for (int i = 0; x[i] != '\0'; i++) {
         len++;
     }
-   printf("%d", len);
+    printf("%d", len);
 
     return 0;
 }
