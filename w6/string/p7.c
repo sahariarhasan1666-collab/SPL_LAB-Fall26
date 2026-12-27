@@ -10,7 +10,7 @@ int main() {
         i++;
     }
     int ck = 1;
-    for (int i = 0, j = count-1; i < j; i++, j--) {
+    for (int i = 0, j = count - 1; i < j; i++, j--) {
         if (x[i] != x[j]) {
             ck = 0;
             break;
