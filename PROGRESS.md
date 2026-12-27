@@ -3,7 +3,7 @@
 
 | Week | Practice | Error Log | Reflection |
 |---|---|---|---|
-| Week 01 | [ ] | [ ] | [ ] |
+| Week 01 | [manual ] | [ ] | [ ] |
 | Week 02 | [ ] | [ ] | [ ] |
 | Week 03 | [ ] | [ ] | [ ] |
 | Week 04 | [ ] | [ ] | [ ] |
